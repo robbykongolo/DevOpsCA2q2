@@ -1,1 +1,1 @@
-echo "ca2 bash CI cloud from Pearse"
+echo "ca2 part 2 bash CI cloud from Pearse"
