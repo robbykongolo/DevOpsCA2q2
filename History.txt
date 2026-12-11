@@ -1,0 +1,330 @@
+    1  mkdir devops
+    2  cd devops
+    3  mkdir week1
+    4  cd week1
+    5  nano hellow.py
+    6  python3 hellow.py
+    7  nano hellow.sh
+    8  chmod +x hellow.sh
+    9  ./hellow.sh
+   10  git remote add origin https://github.com/robbykongolo/devopsWeek1.git
+   11  cd ,
+   12  cd .
+   13  cd.
+   14  cd 
+   15  git remote add origin https://github.com/robbykongolo/devopsWeek1.git
+   16  cd devops/week1
+   17  ls
+   18  git init
+   19  git remote add origin https://github.com/robbykongolo/devopsWeek1.git
+   20  git add .
+   21  git commit -m "Initial Commit" 
+   22  git config --global user.email "x00210997@mytudublin.ie
+   23  git config --global user.name "robbykongolo"
+   24  git commit -m "Initial Commit" 
+   25  git config --global user.email "x00210997@mytudublin.ie"
+   26  git config --global user.name "robbykongolo"
+   27  git commit -m "Initial Commit" 
+   28  git branch -M main 
+   29  git push -u origin main
+   30  nano hellow.sh
+   31  ./hellow.sh
+   32  git add hellow.sh
+   33  git commit -m "Updated file"
+   34  git push
+   35  cd devops
+   36  mkdir week2
+   37  cd week2
+   38  cd devopsWeek1
+   39  cd week2
+   40  cd week1
+   41  cd ../week1
+   42  git pull origin main
+   43  cd ../week2
+   44  git clone https://github.com/robbykongolo/devopsWeek1.git
+   45  git clone https://github.com/robbykongolo/devopsWeek1.git .
+   46  git clone https://github.com/robbykongolo/devopsWeek1.git.
+   47  ls
+   48  nano hellow.sh
+   49  cat hellow.sh
+   50  nano hellow.py
+   51  git add.
+   52  git addd .
+   53  git add .
+   54  git clone https://github.com/robbykongolo/devopsWeek1.git.
+   55  ls
+   56  rm -rf -- ./*
+   57  git clone https://github.com/robbykongolo/devopsWeek1.git.
+   58  git clone https://github.com/robbykongolo/devopsWeek1.git .
+   59  ls
+   60  nano hellow.py
+   61  git add .
+   62  git commit -m "week 2"
+   63  git push
+   64  git tag -a v3 -m "Week 2"
+   65  git log --oneline --decorate
+   66  cd ../week1
+   67  git switch -c CR101
+   68  git branch
+   69  nano cr102.py
+   70  git add .
+   71  git commit -m "CR101WEEK3"
+   72  git push -u origin CR101
+   73  mv cr102.py cr101.py
+   74  git add .
+   75  git commit -m "Fix"
+   76  git push -u origin CR101
+   77  git switch -c CR102
+   78  nano cr102.py
+   79  git add .
+   80  git commit -m "CR102WEEK3"
+   81  git push -u origin CR102
+   82  git checkout main
+   83  git pull origin main
+   84  git merge CR102
+   85  git push origin main
+   86  git log --oneline --graph --all
+   87  git branch -d CR102
+   88  git push origin --deleteCR102
+   89  git push origin --delete CR102
+   90  git clone git@github.com:pearse1104/ca1supp.git
+   91  git clone github.com:pearse1104/ca1supp.git
+   92  git clone git https://github.com/pearse1104/ca1supp
+   93  git clone https://github.com/pearse1104/ca1supp
+   94  ls
+   95  cd ca1supp
+   96  bash ca1supp.sh
+   97  gh create repo devopsCA1suppQ1
+   98  gh api create repo devopsCA1suppQ1
+   99  gh api
+  100  gh api -create repo devopsCA1suppQ1
+  101  ls
+  102  echo supp.txt
+  103  ls
+  104  ls -l
+  105  ls supp.txt
+  106  gh api -x create repo devopsCA1suppQ1
+  107  gh api -X create repo devopsCA1suppQ1
+  108  gh help
+  109  gh repo create devopsCA1suppQ1
+  110  gh auth login
+  111  gh repo create devopsCA1suppQ1
+  112  gh repo create devopsCA1suppQ1 --public
+  113  git push -u origin main
+  114  cd devopsCA1suppQ1
+  115  git push help
+  116  git push -u devopsCA1suppQ1 main
+  117  git push -u https://github.com/robbykongolo/devopsCA1suppQ1 main
+  118  bash ca1supp.sh
+  119  ls
+  120  git add .
+  121  git commit -m "CA1 SUPP"
+  122  git push -u https://github.com/robbykongolo/devopsCA1suppQ1 main
+  123  cd .
+  124  cd
+  125  git clone https://github.com/robbykongolo/devopsCA1suppQ2
+  126  copy
+  127  git copy
+  128  cp
+  129  cp ca1supp.sh
+  130  cd devopsCA1suppQ2
+  131  cp ca1supp.sh
+  132  cp ca1supp.sh devopsCA1suppQ2
+  133  cd
+  134  cp ca1supp.sh devopsCA1suppQ2
+  135  ls
+  136  cp ca1supp/ca1supp.sh devopsCA1suppQ2
+  137  cd devopsCA1suppQ2
+  138  ls
+  139  bash ca1supp.sh
+  140  git add .
+  141  git commit -m "Question 2"
+  142  git push -u origin main
+  143  branch
+  144  git create
+  145  gh api
+  146  gh branch
+  147  git -c
+  148  git switch
+  149  git switch ca1branch
+  150  git switch -c ca1branch
+  151  git change
+  152  git --help
+  153  ls
+  154  git edit
+  155  git start init
+  156  echo supp.txt
+  157  read supp.txt
+  158  read
+  159  ls
+  160  git help everyday
+  161  git edit
+  162  git show
+  163  git help -a
+  164  git add supp.txt robby kongolo
+  165  git echo
+  166  git add supp.txt "robby kongolo"
+  167  git add .
+  168  git push -u origin main
+  169  git branhc
+  170  git branch
+  171  git push
+  172  git push --main origin ca1branch
+  173  git push --set-main origin ca1branch
+  174  git push --set-upstream origin ca1branch
+  175  history > history.txt
+  176  git add .
+  177  git push -u origin main
+  178  git pull
+  179  git add .
+  180  git push -u origin main
+  181  git history
+  182  git status
+  183  git log
+  184  git clone https://github.com/pearse1104/DevOpsCA2q1
+  185  ls
+  186  cd DevOpsCA2q1
+  187  ls
+  188  nano cicd.yml
+  189  nano index.html
+  190  git add .
+  191  git commit -m "Attempt 1" 
+  192  git push https://github.com/robbykongolo/DevOpsCA2q1 origin main
+  193  git push https://github.com/robbykongolo/DevOpsCA2q1 main
+  194  git push https://github.com/robbykongolo/DevOpsCA2q1.git main
+  195  git clone https://github.com/robbykongolo/DevOpsCA2q1.git
+  196  git push https://github.com/robbykongolo/DevOpsCA2q1.git main
+  197  ls
+  198  git pull https://github.com/robbykongolo/DevOpsCA2q1.git
+  199  git config pull.rebase false
+  200  git pull https://github.com/robbykongolo/DevOpsCA2q1.git
+  201  git push https://github.com/robbykongolo/DevOpsCA2q1.git main
+  202  git pull https://github.com/robbykongolo/DevOpsCA2q1.git
+  203  git config pull.ff only
+  204  git pull https://github.com/robbykongolo/DevOpsCA2q1.git
+  205  git rebase
+  206  git pull https://github.com/robbykongolo/DevOpsCA2q1.git
+  207  git merge --no-ff
+  208  git push https://github.com/robbykongolo/DevOpsCA2q1.git main
+  209  git pull https://github.com/robbykongolo/DevOpsCA2q1.git
+  210  git config pull.rebase true 
+  211  git pull https://github.com/robbykongolo/DevOpsCA2q1.git
+  212  git push https://github.com/robbykongolo/DevOpsCA2q1.git main
+  213  ls
+  214  git clone https://github.com/robbykongolo/DevOpsCA2q1.git
+  215  cd
+  216  git clone https://github.com/robbykongolo/DevOpsCA2q1.git
+  217  ls
+  218  delete
+  219  git delete
+  220  git --help
+  221  git rm https://github.com/robbykongolo/DevOpsCA2q1.git
+  222  cd DevOpsCA2q1
+  223  git rm https://github.com/robbykongolo/DevOpsCA2q1.git
+  224  git rm DevOpsCA2q1
+  225  ls
+  226  git mv DevOpsCA2q1
+  227  git -f  mv DevOpsCA2q1 .
+  228  git mv -f DevOpsCA2q1 .
+  229  git mv -f DevOpsCA2q1 cd.
+  230  git mv -f DevOpsCA2q1 cd
+  231  ls
+  232  git mv -f DevOpsCA2q1/DevOpsCA2q1 cd
+  233  cd
+  234  ls
+  235  delete
+  236  git delete
+  237  git --help
+  238  git fetch https://github.com/robbykongolo/DevOpsCA2q1
+  239  cd DevOpsCA2q1
+  240  git fetch https://github.com/robbykongolo/DevOpsCA2q1
+  241  git push https://github.com/robbykongolo/DevOpsCA2q1.git main
+  242  ls
+  243  nano cicd.yml
+  244  git push https://github.com/robbykongolo/DevOpsCA2q1.git main
+  245  git pull https://github.com/robbykongolo/DevOpsCA2q1
+  246  git add .
+  247  git rm --cached DevOpsCA2q1
+  248  -f
+  249  git rm -f --cached DevOpsCA2q1
+  250  ls
+  251  cd DevOpsCA2q1
+  252  git add .
+  253  git commit -m "Attempt 2"
+  254  ls
+  255  cd
+  256  ls
+  257  cd DevOpsCA2q1
+  258  mv DevOpsCA2q1/DevOpsCA2q1 cd
+  259  git add .
+  260  git commit -m "Attempt 2"
+  261  git push https://github.com/robbykongolo/DevOpsCA2q1 main
+  262  git pull https://github.com/pearse1104/DevOpsCA2q1
+  263  git pull https://github.com/robbykongolo/DevOpsCA2q1 main
+  264  git pull https://github.com/robbykongolo/DevOpsCA2q1
+  265  git merge --no ff
+  266  git merge --no-ff
+  267  git merge --no-ff https://github.com/robbykongolo/DevOpsCA2q1
+  268  cd
+  269  git clone https://github.com/robbykongolo/DevOpsCA2q1
+  270  git rm DevOpsCA2q1
+  271  delete
+  272  bash delete
+  273  bash delete DevOpsCA2q1
+  274  bash delete --help
+  275  --help
+  276  help
+  277  cloudshell help
+  278  rm
+  279  rm --help
+  280  rm DevOpsCA2q1
+  281  -r DevOpsCA2q1
+  282  rm -r DevOpsCA2q1
+  283  y
+  284  ls
+  285  rm -r DevOpsCA2q1
+  286  ls
+  287  git clone https://github.com/pearse1104/DevOpsCA2q1
+  288  cd DevOpsCA2Q1
+  289  cd DevOpsCA2q1
+  290  ls
+  291  nano cicd.yml
+  292  nano index.html
+  293  git add .
+  294  git commit -m "Attempt 3"
+  295  git push https://github.com/robbykongolo/DevOpsCA2q1 main
+  296  git pull https://github.com/robbykongolo/DevOpsCA2q1
+  297  git push https://github.com/robbykongolo/DevOpsCA2q1 main
+  298  git config pull.rebase false
+  299  git pull https://github.com/robbykongolo/DevOpsCA2q1
+  300  --help 
+  301  git --help
+  302  git pull https://github.com/robbykongolo/DevOpsCA2q1
+  303  git pull https://github.com/robbykongolo/DevOpsCA2q1 main
+  304  git config pull.rebase true
+  305  git pull https://github.com/robbykongolo/DevOpsCA2q1 main
+  306  git push https://github.com/robbykongolo/DevOpsCA2q1 main
+  307  whoami > Me.txt
+  308  history > history.txt
+  309  git add .
+  310  git commit -m "Attempt 4"
+  311  git push https://github.com/robbykongolo/DevOpsCA2q1 main
+  312  cd
+  313  git clone https://github.com/pearse1104/DevOpsCA2q2
+  314  ls
+  315  cd DevOpsCA2q2
+  316  ls
+  317  nano bash-ci.yml
+  318  nano hello.sh
+  319  git add .
+  320  git commit -m "Question 2"
+  321  git push https://github.com/robbykongolo/DevOpsCA2q2 main
+  322  nano bash-ci.yml
+  323  git switch BASH-CI
+  324  git switch -c BASH-CI
+  325  nano hello.sh
+  326  git add .
+  327  git commit -m "Part 13"
+  328  git push https://github.com/robbykongolo/DevOpsCA2q2 BASH-CI
+  329  whoami > Me.txt
+  330  history > History.txt
